@@ -429,7 +429,7 @@ if st.button("Risolvi Trave (Metodo Cinematico)", type="primary"):
                 # --- Grafico Finale ---
                 st.markdown("### Grafico Linea di Influenza")
                 
-                show_moment = target_type in ["Momento Flettente", "Abbassamento"]
+                show_moment = True
                 
                 if show_moment:
                     fig, (ax1, ax2) = plt.subplots(2, 1, figsize=(12, 8), sharex=True)
