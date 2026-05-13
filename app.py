@@ -496,7 +496,6 @@ if st.button("Risolvi Trave (Metodo Cinematico)", type="primary"):
                                 arrowprops=dict(arrowstyle="->", connectionstyle="arc3,rad=-0.5", color='red', lw=2.0, zorder=6))
                 
                 if show_moment:
-                    draw_supports(ax2)
                     if target_type in ["Taglio", "Momento Flettente", "Rotazione", "Abbassamento"]:
                         ax2.axvline(target_val, color='orange', linestyle='--', alpha=0.8, lw=2)
                     
